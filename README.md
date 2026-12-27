@@ -31,3 +31,33 @@ To organize customer details, categorize enquiries, and track their current stat
 ## Project Type
 Beginner-level manual project. This is not an AI-powered automation yet.
 
+---
+
+## Project 02: Customer Enquiry Automation
+
+### Project Overview
+An automated workflow built using n8n and Google Sheets to manage customer enquiries and update their statuses based on enquiry categories.
+
+### Tools Used
+- n8n
+- Google Sheets
+
+### Workflow Process
+1. **Trigger:** Google Sheets Trigger detects when a new customer enquiry is added.
+2. **Condition:** The IF node checks whether the enquiry category is "Pricing".
+3. **Action:** If the condition is true, the Update Row node automatically changes the enquiry status from "New" to "In Progress".
+
+### Testing
+Successfully tested the workflow with multiple customer enquiries, including Rahul and Anjali.
+
+### Project Outcome
+- Reduced manual status updates.
+- Improved enquiry tracking.
+- Automated repetitive tasks using workflow integration.
+
+### Limitation
+Currently, only Pricing enquiries are automatically updated. Other enquiry categories are not processed by this workflow.
+
+### Documentation
+Project 02 - Customer Enquiry Automation.pdf
+
